@@ -1,0 +1,12 @@
+filename,student,vowel,sample_rate_hz,duration_sec,f0_hz
+vocal_a_jose_vera.wav,jose_vera,a,44100,5.0,118.64
+vocal_a_tomas_alvarado.wav,tomas_alvarado,a,44100,5.0,86.47
+vocal_e_dafne.wav,dafne,e,44100,5.0,177.15
+vocal_e_miguel.wav,miguel,e,44100,5.0,124.36
+vocal_e_patricio.wav,patricio,e,44100,5.0,102.36
+vocal_i_antonella.wav,antonella,i,44100,5.0,263.84
+vocal_i_carlosduran.wav,carlosduran,i,44100,5.0,123.19
+vocal_o_sebastian_etezevz.wav,sebastian_etezevz,o,44100,5.0,113.83
+vocal_o_tomas_araya.wav,tomas_araya,o,44100,5.0,95.81
+vocal_u_antonia.wav,antonia,u,44100,5.0,229.39
+vocal_u_benjamin_cea.wav,benjamin_cea,u,44100,5.0,117.78
